@@ -1,0 +1,22 @@
+{
+  "title": "Law and AI Calendar",
+  "mode": "events",
+  "topic": "Canadian or online AI-and-law conferences, legal professional events, and calls for papers. Include major international AI-and-law research venues.",
+  "lookback_days": 45,
+  "feeds": [
+    {
+      "name": "International Association for Artificial Intelligence and Law",
+      "url": "https://iaail.org/feed/"
+    }
+  ],
+  "sources": [
+    "https://iaail.org/",
+    "https://jurix.nl/",
+    "https://www.osgoode.yorku.ca/events/",
+    "https://www.uottawa.ca/research-innovation/centre-law-technology-society/",
+    "https://www.cba.org/"
+  ],
+  "who_label": "Audience and location",
+  "effect_label": "How to participate",
+  "instructions": "Kind must be exactly Event or Call for papers. Find upcoming events and open submission calls. For an event, use the start date in date_of_event. For a call use the next open abstract or paper deadline in deadline. Give any other deadlines, timezone, venue or online format and registration or submission link in effect when verified. Who should cover audience, geography, and any access limit. Avoid evergreen program pages, expired deadlines, past events, and aggregator-only listings. Use the same canonical organizer URL and kind across runs. In the evidence excerpt include the date or deadline supporting eligibility whenever available."
+}
